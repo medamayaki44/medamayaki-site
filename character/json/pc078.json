@@ -9,26 +9,26 @@
   "image": "img/078.png",
 
   "basic": {
-    "年齢": "XX歳",
-    "性別": "X性",
-    "職業": "xxx",
-    "出身": "xxx",
-    "誕生日": "mm月dd日",
-    "身長": "xxxcm",
-    "一人称": "xxx",
-    "好きなもの": "xxx、xxx",
-    "嫌いなもの": "xxx、xxx"
+    "年齢": "-",
+    "性別": "男性",
+    "職業": "ヤンキー",
+    "出身": "日本",
+    "誕生日": "3月17日",
+    "身長": "176cm",
+    "一人称": "俺",
+    "好きなもの": "水族館",
+    "嫌いなもの": "特になし"
   },
 
   "stats": {
-    "STR": 1,
-    "CON": 1,
-    "POW": 1,
-    "DEX": 1,
-    "APP": 1,
-    "SIZ": 1,
-    "INT": 1,
-    "EDU": 1
+    "STR": 11,
+    "CON": 12,
+    "POW": 15,
+    "DEX": 12,
+    "APP": 14,
+    "SIZ": 12,
+    "INT": 14,
+    "EDU": 16
   },
 
   "personality": [
@@ -36,25 +36,25 @@
       "name": "正義感",
       "left": "強い",
       "right": "弱い",
-      "value": 4
+      "value": 5
     },
     {
       "name": "コミュ力",
       "left": "高い",
       "right": "低い",
-      "value": 4
+      "value": 2
     },
     {
       "name": "発言量",
       "left": "多い",
       "right": "少ない",
-      "value": 4
+      "value": 2
     },
     {
       "name": "表情筋",
       "left": "豊か",
       "right": "無表情",
-      "value": 4
+      "value": 1
     },
     {
       "name": "嘘",
@@ -65,13 +65,17 @@
   ],
 
   "scenarios": [
-    "xxx"
+    "My sweet,Dirty!",
+    "Call the Name of Your Fate",
+    "ルックアフターはあたたかで",
+    "思い立って5分で回せるデートシナリオ第10弾！水族館編",
+    "灰雪に堕ちる"
   ],
 
   "links": [
     {
       "name": "キャラシ",
-      "url": "#"
+      "url": "https://charash.jp/edit/gle89vYgi4Pp"
     },
     {
       "name": "ポイピク",
